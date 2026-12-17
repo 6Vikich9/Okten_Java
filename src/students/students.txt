@@ -1,0 +1,4 @@
+Olya;21;3
+Maksym;18;1
+Iryna;23;5
+Petro;19;2

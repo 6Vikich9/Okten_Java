@@ -1,0 +1,3 @@
+Hi!
+This is text from a file.
+I am learning Java.
